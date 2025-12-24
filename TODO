@@ -1,0 +1,8 @@
+
+
+
+* 基础镜像都变更为 ubuntu:22.04
+* 光懿：先整一个 vdbench 的 dockerfile
+* 静力：整一个 pjdfstest 的镜像
+* Makefile 支持一键编译所有镜像（略过没有更新的镜像）
+
